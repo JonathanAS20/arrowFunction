@@ -1,0 +1,13 @@
+  (  ) => {   }
+
+FUNÇÃO DE SETA   ARROW FUNCTION
+
+objeto
+pessoa = {
+    nome : "Marcos",
+    idade : 45
+}
+pessoa.nome
+
+for () {   }
+map    filter   reduce
